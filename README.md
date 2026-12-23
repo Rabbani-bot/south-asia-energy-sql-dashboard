@@ -4,7 +4,7 @@ An end-to-end analytics project: raw open data → **DuckDB star-schema warehous
 
 ![Dashboard](dashboard/preview.png)
 
-**Live dashboard:** `dashboard/index.html` (enable GitHub Pages to serve it)
+**Live dashboard:** https://rabbani-bot.github.io/south-asia-energy-sql-dashboard/dashboard/
 
 ## Business-style questions answered in SQL
 | # | Question | SQL techniques |
