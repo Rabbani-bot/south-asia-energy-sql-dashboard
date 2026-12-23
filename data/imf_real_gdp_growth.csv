@@ -1,0 +1,10 @@
+country,year,real_gdp_growth_pct,source
+Pakistan,2023,-0.2123637408,"IMF Regional Economic Outlook (Middle East & Central Asia) via FRED series PAKNGDPRPCHPT, updated 2026-01-22"
+Pakistan,2024,2.6218260726,"IMF Regional Economic Outlook (Middle East & Central Asia) via FRED series PAKNGDPRPCHPT, updated 2026-01-22"
+Pakistan,2025,3.1813250121,"IMF Regional Economic Outlook (Middle East & Central Asia) via FRED series PAKNGDPRPCHPT, updated 2026-01-22"
+India,2023,7.3245979295,"IMF Regional Economic Outlook (Asia & Pacific) via FRED series INDNGDPRPCPPPT, updated 2026-10-23"
+India,2024,7.1938638218,"IMF Regional Economic Outlook (Asia & Pacific) via FRED series INDNGDPRPCPPPT, updated 2026-10-23"
+India,2025,7.8188158031,"IMF Regional Economic Outlook (Asia & Pacific) via FRED series INDNGDPRPCPPPT, updated 2026-10-23"
+Bangladesh,2023,5.7751123701,"IMF Regional Economic Outlook (Asia & Pacific) via FRED series BGDNGDPRPCPPPT, updated 2026-04-22"
+Bangladesh,2024,4.2232591125,"IMF Regional Economic Outlook (Asia & Pacific) via FRED series BGDNGDPRPCPPPT, updated 2026-04-22"
+Bangladesh,2025,3.4899067184,"IMF Regional Economic Outlook (Asia & Pacific) via FRED series BGDNGDPRPCPPPT, updated 2026-04-22 (2025 flagged as estimate)"
